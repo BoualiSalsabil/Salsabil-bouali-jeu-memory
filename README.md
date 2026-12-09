@@ -27,6 +27,8 @@ Développer un jeu interactif pour améliorer la mémoire et mettre en pratique 
 1. Télécharger ou cloner le projet.
 2. Ouvrir le dossier du projet.
 3. Ouvrir le fichier `index.html` dans un navigateur.
+## 👩‍💻 Réalisé par
+**Salsabil Bouali**
    
 
 ## 👩‍💻 Auteur
