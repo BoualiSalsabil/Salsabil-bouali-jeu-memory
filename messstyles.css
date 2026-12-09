@@ -1,0 +1,274 @@
+* {
+    box-sizing: border-box;
+}
+ 
+/* 1. Page */
+body {
+    background-image: url(back.png);
+    font-family: Arial, sans-serif;
+    color: rgb(240, 154, 154);
+    margin: 0;
+    padding: 30px;
+    text-align: center;
+}
+ 
+/* 2. En-tête */
+header {
+    background-image: url(head1.png);
+    background-color: whitesmoke;
+    padding: 25px;
+    border-radius: 25px;
+    margin-bottom: 25px;
+}
+ 
+h1 {
+    color: rgb(240, 154, 154);
+    font-size: 40px;
+    text-shadow: 2px 2px 4px palevioletred;
+    transition: all ease-in-out 1s;
+    margin: 5px 0;
+    animation: apparition 2s;
+}
+ 
+h1:hover {
+    transform: scale(1.6);
+    color: hotpink;
+}
+ 
+header p {
+    font-size: 18px;
+}
+ 
+h2 {
+    color: rgb(240, 154, 154);
+    font-size: 25px;
+}
+ 
+/* 3. Conteneur principal <section> */
+.game-container {
+    background-color: whitesmoke;
+    max-width: 90%;
+    margin: auto;
+    padding: 25px;
+    border: 3px solid #edc8f5;
+    border-radius: 25px;
+    box-shadow: 0px 5px 15px pink;
+    text-align: center;
+    animation: apparition 1.2s;
+}
+ 
+/* 4. les Boutons*/
+.levels {
+    margin: 20px;
+}
+ 
+.levels button {
+    background-color: white;
+    color: rgb(240, 154, 154);
+    border: 2px solid #ec9bc6;
+    border-radius: 20px;
+    padding: 12px 25px;
+    margin: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+ 
+.levels button:hover {
+    background-color: rgb(240, 154, 154);
+    color: white;
+    transform: scale(1.08);
+}
+ 
+/* 5. Statistiques */
+.statistics {
+    background-color: rgb(255, 192, 203);
+    border: 2px solid pink;
+    border-radius: 20px;
+    padding: 15px;
+    margin: 20px auto;
+}
+ 
+.stat {
+    display: inline-block;
+    width: 30%;
+}
+ 
+.stat span {
+    font-weight: bold;
+    font-size: 16px;
+    color: white;
+}
+ 
+.stat p {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+    margin: 8px;
+}
+ 
+/* 6. Grille des cartes */
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+}
+ 
+/* Niveau difficile : 24 cartes sur 6 colonnes */
+.game-board.hard {
+    grid-template-columns: repeat(6, 1fr);
+}
+ 
+/* Style de chaque carte */
+.card {
+    height: 150px;
+    background-color: rgb(255, 192, 203);
+    color: white;
+    border: 3px solid rgb(240, 154, 154);
+    border-radius: 18px;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0px 4px 7px rgb(240, 154, 154);
+    transition: 0.4s;
+}
+ 
+.card span {
+    display: inline-block;
+}
+ 
+.card:hover {
+    background-color: hotpink;
+    transform: translateY(-5px);
+}
+ 
+/* Carte retournée */
+.card.flipped {
+    background-color: #fff0fb;
+    color: rgb(255, 192, 203);
+    transform: rotateY(180deg);
+}
+ 
+.card.flipped span {
+    transform: rotateY(180deg);
+}
+ 
+/* Paire trouvée */
+.card.matched {
+    background-color: #c9f2d4;
+    border-color: #91d5a4;
+    cursor: default;
+}
+ 
+/* 7. Bouton recommencer */
+#restart {
+    background-color: rgb(255, 192, 203);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 14px 30px;
+    margin: 15px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+ 
+#restart:hover {
+    background-color: rgb(240, 154, 154);
+    transform: scale(1.05);
+}
+ 
+/* 8. Meilleur score */
+.best-score {
+    background-color: rgb(255, 192, 203);
+    border: 2px solid #ec9bc6;
+    border-radius: 18px;
+    padding: 12px;
+    margin: 15px auto;
+    width: 70%;
+    color: white;
+}
+ 
+.best-score h3 {
+    color: white;
+}
+ 
+#best-score {
+    font-weight: bold;
+    font-size: 18px;
+}
+ 
+/* 9. Message du jeu */
+#message {
+    color: rgb(240, 154, 154);
+    font-size: 20px;
+    font-weight: bold;
+}
+ 
+/* 10. Pied de page */
+footer {
+    margin-top: 25px;
+    color: #ec9bc6;
+    font-size: 14px;
+}
+ 
+/* 11. Animation */
+@keyframes apparition {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+ 
+/* 12. Adaptation aux écrans moyens et petits */
+@media (max-width: 768px) {
+    .game-board,
+    .game-board.hard {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+ 
+@media (max-width: 600px) {
+    body {
+        padding: 8px;
+    }
+ 
+    .game-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px;
+    }
+ 
+    h1 {
+        font-size: 30px;
+    }
+ 
+    .levels button {
+        padding: 10px 12px;
+        margin: 4px;
+    }
+ 
+    .card {
+        height: 70px;
+        font-size: 25px;
+    }
+ 
+    .best-score {
+        width: 95%;
+    }
+}
+ 
+@media (max-width: 480px) {
+    .game-board,
+    .game-board.hard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+ 

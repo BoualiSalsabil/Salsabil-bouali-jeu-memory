@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="messstyles.css">
+    <title>Memory Game</title>
+</head>
+<body>
+    <!-- En-tête du jeu -->
+    <header>
+        <h1>Memory Game</h1>
+        <p class="subtitle">Retrouve toutes les paires !</p>
+    </header>
+    <!-- Contenu principal -->
+     <main>
+        <section class="game-container">
+            <!-- Choix du niveau -->
+             <h2>Choisis ton niveau</h2>
+             <div class="levels">
+                <button type="button" id="easy">Facile</button>
+                <button type="button" id="medium">Moyen</button>
+                <button type="button" id="hard">Difficile</button>
+            </div>
+            <!-- Statistiques du jeu -->
+            <div class="statistics">
+                <div class="stat">
+                    <span>Coups</span>
+                    <p id="moves">0</p>
+                </div>
+                <div class="stat">
+                    <span>Temps</span>
+                    <p id="timer">00:00</p>
+                </div>
+                <div class="stat">
+                    <span>Paires trouvées</span>
+                    <p id="pairs">0</p>
+                </div>
+            </div>
+            <!-- Grille des cartes -->
+             <div id="game-board" class="game-board">
+            <!--créées par JavaScript -->
+            </div>
+            <!-- Bouton recommencer -->
+            <button type="button" id="restart">Recommencer</button>
+            <!-- Meilleur score -->
+            <div class="best-score">
+                <h3>Meilleur score</h3>
+                <p id="best-score">Aucun score</p>
+            </div>
+            <!-- Message du jeu -->
+            <p id="message" aria-live="polite"></p>
+        </section>
+    </main>
+    <!-- Pied de page -->
+    <footer>
+        <p>Memory Game - Projet Développement Web 2026/2027</p>
+        <p>développé par Salsabil</p>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>
