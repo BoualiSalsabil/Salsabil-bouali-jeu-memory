@@ -15,6 +15,10 @@ Memory Game est un jeu de mémoire où le joueur doit retrouver les paires de ca
 - HTML5
 - CSS3
 - JavaScript
+## 🎮 Règles du jeu
+- Retourner deux cartes à chaque tour.
+- Trouver les deux symboles identiques.
+- Retrouver toutes les paires pour gagner.
 
 ## 🎯 Objectif du projet
 Développer un jeu interactif pour améliorer la mémoire et mettre en pratique les connaissances en HTML, CSS et JavaScript.
@@ -23,6 +27,7 @@ Développer un jeu interactif pour améliorer la mémoire et mettre en pratique 
 1. Télécharger ou cloner le projet.
 2. Ouvrir le dossier du projet.
 3. Ouvrir le fichier `index.html` dans un navigateur.
+   
 
 ## 👩‍💻 Auteur
 Projet réalisé dans le cadre d'un travail universitaire.
